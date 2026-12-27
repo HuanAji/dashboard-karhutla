@@ -145,7 +145,7 @@ if season_option != "Semua Musim":
 # ---------------------------------------------------------------------------
 # Header
 # ---------------------------------------------------------------------------
-st.title("🔥 Dashboard Visualisasi Interaktif Karhutla Indonesia (2012–2026)")
+st.title("Dashboard Visualisasi Interaktif Karhutla Indonesia (2012–2026)")
 st.markdown(
     "Pemantauan titik panas (*hotspots*) berbasis data satelit **NASA FIRMS — VIIRS 375 m (Suomi NPP)**, "
     "lisensi CC BY 4.0. *Catatan: data Januari 2012 & November 2026 bersifat parsial (Suomi NPP berakhir 2 Nov 2026).*"
